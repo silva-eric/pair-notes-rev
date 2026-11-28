@@ -1,2 +1,2 @@
 # Pair notes
-Favorite hobby:
+Favorite hobby: exploring
